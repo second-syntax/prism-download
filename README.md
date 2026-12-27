@@ -10,7 +10,7 @@
 | 팩 | 담는 것 | 받기 |
 | --- | --- | --- |
 | **Lite 팩** | 딱 필요한 것만: 탐색기 창 하나, 폴더 트리, 미리보기, 폴더·드라이브 전체 이름 찾기, 기본 파일 작업, 메모장·계산기·그림판 | [Prism-Lite-Setup-0.1.4.exe](https://github.com/second-syntax/prism-download/releases/download/simple-v0.1.4/Prism-Lite-Setup-0.1.4.exe) |
-| Standard 팩 | Lite 팩 + 창 4개·탭, 도구 칸 나누기와 도구 별도 창, 정리·크기와 중복 확인·폴더 비교 | 공개 예정 |
+| Standard 팩 | Lite 팩 + 탐색기 창 4개까지, 도구 칸 나누기와 도구 별도 창, 폴더 펼쳐보기, 정리·크기와 중복 확인·폴더 비교 | 공개 예정 |
 | AI 팩 | Standard 팩 + AI가 함께 찾고 정리 | 준비 중 |
 
 모든 버전은 [Releases](https://github.com/second-syntax/prism-download/releases)에 있어요.
